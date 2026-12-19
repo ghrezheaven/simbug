@@ -7,5 +7,4 @@ Stack: PHP native, MySQL, JavaScript, Bootstrap 5 (template AdminLTE 4).
 3. Salin `config.example.php` jadi `config.php`, isi user/password MySQL.
 4. Buka `http://localhost/simbug/`.
 
-Akun contoh: `admin` / `admin123`, `user1` / `user123`.
-# simbug
+Akun contoh: `admin` / `admin123`, `user1` / `user123`
